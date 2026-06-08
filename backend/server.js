@@ -29,6 +29,14 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'OK', message: 'AuraEcommerce API is running' });
 });
 
+app.use(cors({
+  origin: [
+    'http://localhost:4200',
+    'https://aura-ecommerce-xxxx.vercel.app'  // Add your Vercel URL
+  ],
+  credentials: true
+}));
+
 // Error handling middleware
 app.use((err, req, res, next) => {
   console.error(err.stack);
