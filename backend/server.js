@@ -32,7 +32,7 @@ app.get('/api/health', (req, res) => {
 app.use(cors({
   origin: [
     'http://localhost:4200',
-    'https://aura-ecommerce-xxxx.vercel.app'  // Add your Vercel URL
+    'https://aura-ecommerce-bhavesh.vercel.app'  // Add your Vercel URL
   ],
   credentials: true
 }));
